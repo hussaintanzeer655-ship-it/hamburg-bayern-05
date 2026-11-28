@@ -1,0 +1,12 @@
+/* minimalist layout */
+:root{--bg:#f7f7f7;--panel:#fff;--accent:#0b6aff}
+*{box-sizing:border-box}
+body{margin:0;font-family:Verdana, sans-serif;background:var(--bg);color:#111}
+.site-header{text-align:center;padding:26px;background:linear-gradient(135deg,#0b6aff 0%, #9bd3ff 100%);color:white}
+.container{max-width:860px;margin:0 auto;padding:14px}
+.nav-anchors{display:flex;gap:14px;list-style:none;padding:0;margin:8px 0;justify-content:center}
+.nav-anchors a{text-decoration:none;color:#0b6aff}
+.panel{background:var(--panel);border:1px solid #e5e5e5;border-radius:8px;padding:14px;margin:12px 0}
+.panel h2{margin:0 0 6px}
+.footer{text-align:center;padding:12px;color:#666}
+@media (max-width:700px){.nav-anchors{flex-wrap:wrap}.panel{padding:12px}}
